@@ -3,8 +3,8 @@
 
 Usage: python3 bench/build_site.py bench/results/2026-12-05 [--site site]
 Reads summary.json, validation.json, config.json and every runs/*/*/score.json, copies screenshots
-(converted to JPEG with macOS `sips` when available), and renders site/index.html from
-site/template.html. Every number on the page comes from these files.
+(converted to JPEG with macOS `sips` when available), and renders the current homepage and historical
+benchmark page from their templates. Historical scores and run details come from these files.
 """
 from __future__ import annotations
 
@@ -252,7 +252,8 @@ def main() -> None:
         "OVERALL_DELTA": f'{overall["skills"] - overall["baseline"]:+.0f}',
         "PRE_B": pct(pre["baseline"]) if pre else "", "PRE_S": pct(pre["skills"]) if pre else "",
         "N_RUNS": str(n_runs), "TRIALS": str(trials), "MODEL": esc(config["model"]), "EFFORT": esc(config["effort"]),
-        "RUNNER": esc(config["runner"]), "DATE": esc(graded_label), "N_CHECKS": str(sum(len(data["tasks"][t]["checks"]) for t in data["tasks"])),
+        "RUNNER": esc(config["runner"]), "DATE": esc(graded_label), "RESULTS_SET": esc(root.name),
+        "N_CHECKS": str(sum(len(data["tasks"][t]["checks"]) for t in data["tasks"])),
         "TASK_ROWS": "".join(task_row(t) for t in TASKS if t in tasks),
         "TABS": "".join(tabs), "PANELS": "".join(panels),
         "T4_FIXTURE": fig(shots.get("04-launch-audit/fixture", {}).get("desktop-fold"), "The home page as handed to the agent"),
@@ -268,10 +269,18 @@ def main() -> None:
         "TOK_B": f"{tokens['baseline']:,}", "TOK_S": f"{tokens['skills']:,}", "SEC_B": str(seconds["baseline"]), "SEC_S": str(seconds["skills"]),
         "DATA_JSON": json.dumps(data, separators=(",", ":")).replace("</", "<\\/"),
     }
-    template = (site / "template.html").read_text()
-    out = re.sub(r"\{\{([A-Z0-9_]+)\}\}", lambda m: values[m.group(1)], template)
-    (site / "index.html").write_text(out)
-    print(f"built {site / 'index.html'}: {n_runs} runs, overall {overall}")
+    for template_name, output_name in (
+        ("template.html", "index.html"),
+        ("history-template.html", "history.html"),
+    ):
+        template = (site / template_name).read_text()
+        out = re.sub(r"\{\{([A-Z0-9_]+)\}\}", lambda m: values[m.group(1)], template)
+        unresolved = re.findall(r"\{\{[A-Z0-9_]+\}\}", out)
+        if unresolved:
+            raise ValueError(f"{template_name} contains unresolved placeholders: {', '.join(unresolved)}")
+        (site / output_name).write_text(out)
+        print(f"built {site / output_name}")
+    print(f"historical results: {n_runs} runs, overall {overall}")
 
 
 if __name__ == "__main__":

@@ -35,19 +35,10 @@ The latest evaluation adds category-level measurements across a broader range of
 | 15. Systematic debugging | 81.6% | 93.0% | +11.4 |
 
 <!-- RESULTS:START -->
-**Historical public Set 2 benchmark**, graded December 5, 2026: Codex CLI with gpt-6.2-sol at medium effort, three runs per task per condition, 69 hidden checks. These task-level scores are the original published run records, separate from the latest 15-category internal evaluation.
-
-| Task | Without skills | With skills |
-|---|---:|---:|
-| Launch audit (four-page site, 27 planted problems, one-line prompt) | 90.9% | 93.9% |
-| Motion pass | 100.0% | 100.0% |
-| Booking form | 98.1% | 96.3% |
-| **Overall** | **96.3%** | **96.7%** |
-
-The skills made a consistent difference on the open-ended launch audit: every run with them added meta descriptions, and none of the runs without them did. The other two tasks were at or near the ceiling either way, so the overall gap is small. One run with skills opened no skill and still added the descriptions, so part of that gap may be run-to-run variation. Seven grader corrections were made after the runs, applied to both conditions and [disclosed run by run](bench/results/2026-12-05-set2/CORRECTIONS.md). An easier [calibration set](bench/results/2026-12-05-calibration/) tied at 98.8%.
+The original Set 2 scores, run-by-run hidden-check matrix, task descriptions, screenshots, grader corrections, and methodology are preserved in the [historical benchmark archive](https://thegoat395.github.io/Agent-Skills/history.html). The source data remains available under [`bench/results/`](bench/results/).
 <!-- RESULTS:END -->
 
-Every check from every run, the agent's actual output, the method and the limits are on the **[benchmark site](https://thegoat395.github.io/Agent-Skills/)**. The harness is in [`bench/`](bench/), so you can rerun it, or add a task of your own.
+The [current evaluation](https://thegoat395.github.io/Agent-Skills/) presents the broader 15-category internal ranking. The historical benchmark archive documents the earlier three-task public test. The harness is in [`bench/`](bench/), so you can rerun that benchmark or add a task of your own.
 
 ## Install
 
