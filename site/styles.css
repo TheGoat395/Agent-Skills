@@ -75,6 +75,7 @@ h1 { font-size: var(--text-display); line-height: 1.02; letter-spacing: -0.045em
 .score-cell.is-skills { background: color-mix(in srgb, var(--accent) 12%, var(--bg-raised-2)); }
 .score-label { font-size: var(--text-small); color: var(--ink-2); }
 .score-num { font-size: clamp(2.25rem, 1.5rem + 3.2vw, 4.25rem); line-height: 1; font-weight: 520; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
+.score-num.range { font-size: clamp(1.65rem, 1.2rem + 1.4vw, 2.4rem); letter-spacing: -0.035em; }
 .is-skills .score-num { color: var(--accent); }
 .score-label { display: inline-flex; align-items: center; gap: 8px; }
 .score-label .key.s { margin-left: 0; }

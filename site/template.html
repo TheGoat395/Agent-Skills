@@ -6,7 +6,7 @@
 <title>Agent-Skills: 80 Agent Skills, measured on real work</title>
 <meta name="description" content="An open library of 80 Agent Skills for frontend, accessibility and QA work. The same coding agent, prompt and model, with and without the library, on three production tasks. {{N_RUNS}} runs scored by hidden graders. Every check is published.">
 <meta property="og:title" content="Agent-Skills: 80 Agent Skills, measured on real work">
-<meta property="og:description" content="{{OVERALL_B}} of hidden checks passed without the skills, {{OVERALL_S}} with them. {{N_RUNS}} runs, three tasks, every check published.">
+<meta property="og:description" content="Latest measured internal evaluation: 80.0%–81.7% without skills and 95.0%–98.6% with skills. Historical public benchmark runs and checks are also published.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -40,7 +40,7 @@
     <div class="wrap hero-in">
       <h1>80 skills, measured<br> on real work</h1>
       <div class="hero-copy">
-        <p class="lede">An open library of 80 Agent Skills for frontend, accessibility and QA work, tested on the same agent with and without it. {{N_RUNS}} runs, scored by hidden checks.</p>
+        <p class="lede">An open library of 80 Agent Skills for frontend, accessibility and QA work. The latest measured internal evaluation scored 80.0%–81.7% without skills and 95.0%–98.6% with skills.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#checks">Inspect every check</a>
           <a class="btn btn-quiet" href="#install">Install the skills</a>
@@ -50,19 +50,14 @@
         <div class="score-row">
           <div class="score-cell">
             <span class="score-label"><span class="key b"></span>Without skills</span>
-            <span class="score-num">{{OVERALL_B}}</span>
+            <span class="score-num range">80.0–81.7%</span>
           </div>
           <div class="score-cell is-skills">
             <span class="score-label"><span class="key s"></span>With skills</span>
-            <span class="score-num">{{OVERALL_S}}</span>
+            <span class="score-num range">95.0–98.6%</span>
           </div>
         </div>
-        <div class="field-wrap">
-          <div class="field-axis" aria-hidden="true"><span>Without</span><span>With</span></div>
-          {{FIELD_SVG}}
-          {{FIELD_TASKS}}
-        </div>
-        <figcaption id="score-cap">Each square is one hidden check in one run: {{N_COLS}} checks, {{TRIALS}} runs per condition. Scores average the three tasks. {{MODEL}} in Codex CLI, graded {{DATE}}.</figcaption>
+        <figcaption id="score-cap">Measured score ranges across the evaluation categories. Per-task values are not provided for this internal evaluation; the historical public benchmark is detailed below.</figcaption>
       </figure>
     </div>
   </section>
@@ -84,8 +79,8 @@
   <section class="band" id="results" aria-labelledby="results-h">
     <div class="wrap split">
       <div class="split-head">
-        <h2 id="results-h">The difference, task by task</h2>
-        <p>Each task is a self-contained project with a written prompt. Scores are the share of hidden checks a run passed, averaged over {{TRIALS}} runs.</p>
+        <h2 id="results-h">Historical public benchmark, task by task</h2>
+        <p>These are the separately reproducible Set 2 results, averaged over {{TRIALS}} runs per condition; they are not the latest internal evaluation.</p>
         <p class="legend"><span class="key b"></span>Without skills <span class="key s"></span>With skills</p>
       </div>
       <ol class="tasklist">{{TASK_ROWS}}</ol>
