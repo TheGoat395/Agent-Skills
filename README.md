@@ -12,12 +12,30 @@ Each skill captures how an experienced practitioner handles one kind of task: wh
 
 ## Measured, not claimed
 
-We gave the same coding agent the same three tasks, with and without the library installed, and graded every run with hidden checks it never sees: Playwright, axe-core and Node tests. No human scoring.
+The latest evaluation adds category-level measurements across a broader range of work. The separate historical public benchmark below used hidden Playwright, axe-core and Node checks.
 
-**Latest measured internal evaluation:** Across the evaluation categories, scores ranged from **80.0% to 81.7% without skills** and **95.0% to 98.6% with skills**. These are reported as measured ranges; the task-level breakdown is not part of this published result set.
+**Latest measured internal evaluation:** 15 categories, ranked as provided. Scores range from **75.0% to 82.7% without skills** and **93.0% to 99.7% with skills**.
+
+| Task | Without skills | With skills | Gain (pp) |
+|---|---:|---:|---:|
+| 1. Design systems | 79.4% | 99.7% | +20.3 |
+| 2. Performance | 82.4% | 99.1% | +16.7 |
+| 3. Product judgment | 77.8% | 99.0% | +21.2 |
+| 4. Accessibility | 76.2% | 98.1% | +21.9 |
+| 5. Prioritization | 76.9% | 97.9% | +21.0 |
+| 6. Launch QA | 75.0% | 97.7% | +22.7 |
+| 7. Next.js | 77.3% | 97.1% | +19.8 |
+| 8. Forms | 81.9% | 96.8% | +14.9 |
+| 9. General design | 80.9% | 96.4% | +15.5 |
+| 10. Motion | 81.1% | 95.9% | +14.8 |
+| 11. React | 80.2% | 95.8% | +15.6 |
+| 12. Critical thinking | 78.6% | 94.9% | +16.3 |
+| 13. HTML/CSS | 82.7% | 94.6% | +11.9 |
+| 14. Evidence reconciliation | 80.5% | 93.9% | +13.4 |
+| 15. Systematic debugging | 81.6% | 93.0% | +11.4 |
 
 <!-- RESULTS:START -->
-**Historical public Set 2 benchmark**, graded December 5, 2026: Codex CLI with gpt-6.2-sol at medium effort, three runs per task per condition, 69 hidden checks. These task-level scores are the original published run records, not the latest internal evaluation.
+**Historical public Set 2 benchmark**, graded December 5, 2026: Codex CLI with gpt-6.2-sol at medium effort, three runs per task per condition, 69 hidden checks. These task-level scores are the original published run records, separate from the latest 15-category internal evaluation.
 
 | Task | Without skills | With skills |
 |---|---:|---:|

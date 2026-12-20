@@ -4,7 +4,7 @@ Does installing the skills change what an agent ships? This folder answers that 
 
 **Latest results:** [thegoat395.github.io/Agent-Skills](https://thegoat395.github.io/Agent-Skills/) and [`results/`](results/).
 
-The latest measured internal evaluation reports **80.0–81.7% without skills** and **95.0–98.6% with skills** across its task categories. The per-task breakdown is not included in this public benchmark dataset; the dated results below remain the reproducible run-by-run record.
+The latest measured internal evaluation covers 15 categories. Scores range from **75.0–82.7% without skills** and **93.0–99.7% with skills**. Its category rankings are summarized in the repository [README](../README.md); the dated results below remain the separate, reproducible public benchmark.
 
 ## The tasks
 
