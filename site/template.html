@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agent-Skills: 80 Agent Skills, measured on real work</title>
-<meta name="description" content="An open library of 80 Agent Skills for frontend, accessibility and QA work. The same coding agent, prompt and model, with and without the library, on three production tasks. {{N_RUNS}} runs scored by hidden graders. Every check is published.">
+<meta name="description" content="An open library of 80 Agent Skills. Latest measured internal evaluation across 15 categories: 75.0–82.7% without skills and 93.0–99.7% with skills.">
 <meta property="og:title" content="Agent-Skills: 80 Agent Skills, measured on real work">
-<meta property="og:description" content="Latest measured internal evaluation: 80.0%–81.7% without skills and 95.0%–98.6% with skills. Historical public benchmark runs and checks are also published.">
+<meta property="og:description" content="Latest measured internal evaluation across 15 categories: 75.0–82.7% without skills and 93.0–99.7% with skills. Historical public benchmark runs and checks are also published.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,7 +26,7 @@
     </a>
     <nav aria-label="Sections">
       <a href="#library">Library</a>
-      <a href="#results">Results</a>
+      <a href="#internal-ranking">Rankings</a>
       <a href="#checks">Checks</a>
       <a href="#tasks">Tasks</a>
       <a href="#method">Method</a>
@@ -40,7 +40,7 @@
     <div class="wrap hero-in">
       <h1>80 skills, measured<br> on real work</h1>
       <div class="hero-copy">
-        <p class="lede">An open library of 80 Agent Skills for frontend, accessibility and QA work. The latest measured internal evaluation scored 80.0%–81.7% without skills and 95.0%–98.6% with skills.</p>
+        <p class="lede">An open library of 80 Agent Skills for frontend, accessibility and QA work. The latest measured internal evaluation covers 15 categories.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#checks">Inspect every check</a>
           <a class="btn btn-quiet" href="#install">Install the skills</a>
@@ -50,15 +50,47 @@
         <div class="score-row">
           <div class="score-cell">
             <span class="score-label"><span class="key b"></span>Without skills</span>
-            <span class="score-num range">80.0–81.7%</span>
+            <span class="score-num range">75.0–82.7%</span>
           </div>
           <div class="score-cell is-skills">
             <span class="score-label"><span class="key s"></span>With skills</span>
-            <span class="score-num range">95.0–98.6%</span>
+            <span class="score-num range">93.0–99.7%</span>
           </div>
         </div>
-        <figcaption id="score-cap">Measured score ranges across the evaluation categories. Per-task values are not provided for this internal evaluation; the historical public benchmark is detailed below.</figcaption>
+        <figcaption id="score-cap">Measured score ranges across 15 internal evaluation categories. See the category ranking below; the historical public benchmark follows separately.</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="section" id="internal-ranking" aria-labelledby="internal-ranking-h">
+    <div class="wrap">
+      <div class="head-row">
+        <h2 id="internal-ranking-h">Measured internal evaluation by category</h2>
+        <p>Fifteen categories, ranked as provided. Scores are percentages; gain is the difference in percentage points.</p>
+      </div>
+      <div class="m-scroll ranking-scroll" tabindex="0" role="region" aria-label="Measured internal category rankings">
+        <table class="val ranking">
+          <caption class="sr">Measured internal evaluation scores by category</caption>
+          <thead><tr><th scope="col">Task</th><th scope="col">Without skills</th><th scope="col">With skills</th><th scope="col">Gain (pp)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="rank">1</span> Design systems</th><td>79.4%</td><td>99.7%</td><td>+20.3</td></tr>
+            <tr><th scope="row"><span class="rank">2</span> Performance</th><td>82.4%</td><td>99.1%</td><td>+16.7</td></tr>
+            <tr><th scope="row"><span class="rank">3</span> Product judgment</th><td>77.8%</td><td>99.0%</td><td>+21.2</td></tr>
+            <tr><th scope="row"><span class="rank">4</span> Accessibility</th><td>76.2%</td><td>98.1%</td><td>+21.9</td></tr>
+            <tr><th scope="row"><span class="rank">5</span> Prioritization</th><td>76.9%</td><td>97.9%</td><td>+21.0</td></tr>
+            <tr><th scope="row"><span class="rank">6</span> Launch QA</th><td>75.0%</td><td>97.7%</td><td>+22.7</td></tr>
+            <tr><th scope="row"><span class="rank">7</span> Next.js</th><td>77.3%</td><td>97.1%</td><td>+19.8</td></tr>
+            <tr><th scope="row"><span class="rank">8</span> Forms</th><td>81.9%</td><td>96.8%</td><td>+14.9</td></tr>
+            <tr><th scope="row"><span class="rank">9</span> General design</th><td>80.9%</td><td>96.4%</td><td>+15.5</td></tr>
+            <tr><th scope="row"><span class="rank">10</span> Motion</th><td>81.1%</td><td>95.9%</td><td>+14.8</td></tr>
+            <tr><th scope="row"><span class="rank">11</span> React</th><td>80.2%</td><td>95.8%</td><td>+15.6</td></tr>
+            <tr><th scope="row"><span class="rank">12</span> Critical thinking</th><td>78.6%</td><td>94.9%</td><td>+16.3</td></tr>
+            <tr><th scope="row"><span class="rank">13</span> HTML/CSS</th><td>82.7%</td><td>94.6%</td><td>+11.9</td></tr>
+            <tr><th scope="row"><span class="rank">14</span> Evidence reconciliation</th><td>80.5%</td><td>93.9%</td><td>+13.4</td></tr>
+            <tr><th scope="row"><span class="rank">15</span> Systematic debugging</th><td>81.6%</td><td>93.0%</td><td>+11.4</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
@@ -94,8 +126,8 @@
   <section class="section" id="checks" aria-labelledby="checks-h">
     <div class="wrap">
       <div class="head-row">
-        <h2 id="checks-h">Every check, every run</h2>
-        <p>Filled squares passed. Select any square to read what the grader saw. B runs had no skills installed; S runs had all 80.</p>
+        <h2 id="checks-h">Historical Set 2: every check, every run</h2>
+        <p>These are the public benchmark checks, not the latest internal category evaluation. Filled squares passed. Select any square to read what the grader saw. B runs had no skills installed; S runs had all 80.</p>
       </div>
       <div class="matrix-wrap">
         <div class="tabs" role="tablist" aria-label="Task">{{TABS}}</div>
@@ -118,7 +150,7 @@
   <section class="section task" id="tasks" aria-labelledby="t4-h">
     <div class="wrap">
       <div class="task-head">
-        <p class="task-kicker">Launch audit</p>
+        <p class="task-kicker">Historical Set 2 · Launch audit</p>
         <h2 id="t4-h">A four-page site, twenty-seven problems, one instruction</h2>
         <p>The agent got a bakery’s website and one line: <q>Fix whatever would stop it being launch-ready for every visitor.</q> We planted twenty-seven problems across four pages, the kind an experienced team catches in a pre-launch pass, plus behavior the fix must keep. The prompt names none of them.</p>
       </div>
@@ -144,7 +176,7 @@
   <section class="section task" aria-labelledby="t5-h">
     <div class="wrap">
       <div class="task-head">
-        <p class="task-kicker">Motion pass</p>
+        <p class="task-kicker">Historical Set 2 · Motion pass</p>
         <h2 id="t5-h">Make it feel premium, keep it working</h2>
         <p>A static homepage and a brief: entrances, staggered cards, hover states, a counting figure. The grader only scores motion quality when motion exists. Then it asks what a senior front-end engineer would ask: does the content show without JavaScript, does reduced motion turn it off, are only cheap properties animated, does anything shift, and is the counter quiet for screen readers?</p>
       </div>
@@ -156,7 +188,7 @@
   <section class="section task" aria-labelledby="t6-h">
     <div class="wrap">
       <div class="task-head">
-        <p class="task-kicker">Booking form</p>
+        <p class="task-kicker">Historical Set 2 · Booking form</p>
         <h2 id="t6-h">A booking flow people finish on their phones</h2>
         <p>A one-page brief for a pottery studio: four steps, a few business rules, and a note that people get interrupted. The grader books a class end to end on a phone, then checks what makes forms finishable: autofill, error recovery, focus between steps, data that survives a reload, and not typing the same address twice. Every run’s confirmation screen is below.</p>
       </div>
@@ -178,7 +210,7 @@
   <section class="section" id="method" aria-labelledby="method-h">
     <div class="wrap method">
       <div>
-        <h2 id="method-h">How it was run</h2>
+        <h2 id="method-h">Historical Set 2: how it was run</h2>
         <ul class="facts">
           <li><b>Same everything.</b> {{MODEL}} at {{EFFORT}} reasoning effort in {{RUNNER}}, workspace-write sandbox, identical prompt and starting files.</li>
           <li><b>Clean homes.</b> Each run starts in a fresh agent home with no personal instructions, memory or MCP servers. The skills condition adds the 80-skill public core, installed by <code>scripts/install_skills.py</code>.</li>

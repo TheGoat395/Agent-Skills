@@ -229,6 +229,12 @@ h1 { font-size: var(--text-display); line-height: 1.02; letter-spacing: -0.045em
 .val thead th { color: var(--ink-3); font-weight: 500; font-size: var(--text-xs); }
 .val td { font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--ink-2); }
 .val td:last-child { color: var(--ink); }
+.ranking-scroll { margin-top: 24px; }
+.ranking { min-width: 620px; }
+.ranking th:first-child { min-width: 210px; }
+.ranking tbody th { text-align: left; color: var(--ink); font-weight: 400; }
+.ranking .rank { display: inline-block; width: 2.4em; font-family: var(--mono); font-variant-numeric: tabular-nums; color: var(--ink-3); }
+.ranking td:nth-child(3), .ranking td:nth-child(4) { color: var(--accent); }
 .limits-h { margin-top: 40px; font-size: 1.0625rem; }
 .limits { margin-top: 14px; gap: 10px; }
 .limits li { font-size: var(--text-small); color: var(--ink-2); padding-left: 18px; position: relative; }
